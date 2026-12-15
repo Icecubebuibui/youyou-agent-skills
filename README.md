@@ -11,6 +11,7 @@ We help Chinese users actually adopt AI tools â€” Grok, Claude, GPT and Gemini â
 - Custom agent skills for everyday AI workflows
 - AI product testing and honest write-ups, published weekly on X
 - Next: integrating the Grok API and Grok Bot for real-time, X-aware research and support automation
+- Grok integration plan: [docs/grok-integration-plan.md](docs/grok-integration-plan.md)
 
 ## Links
 
